@@ -1,7 +1,3 @@
-Welcome to the AI-math-tutor wiki!
-
----
-
 ## **1. Title**
 
 **Project Title**: SmartStudy+ (Adaptive Learning & Test Preparation Platform)
