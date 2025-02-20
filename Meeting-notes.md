@@ -61,9 +61,6 @@
 - Practiced presenting presentation
 - Further enhanced the presentation to be better
 - Agreed on conversion from react to NextJS
-**Meeting Summary:** 
-- Started drafting an initial presentation
-- Assigned slides for each team member to work on and present.
 
 ## Meeting Date: Feb 11, 2025
 
@@ -73,3 +70,21 @@
 - Conversion to NextJS completed
 - Started working on a CI / CD for automatic deployment.
 - Assigned development tasks to team members.
+
+## Meeting Date: Feb 11, 2025
+
+**Duration:** 30 minutes
+
+**Meeting Summary:** 
+- Conversion to NextJS completed
+- Started working on a CI / CD for automatic deployment.
+- Assigned development tasks to team members.
+- Deployed a working production level website for demos.
+
+## Meeting Date: Feb 17, 2025
+
+**Duration:** 30 minutes
+
+**Meeting Summary:** 
+- Started working on user stories
+- Discussed developmental plans for future & expectations.
