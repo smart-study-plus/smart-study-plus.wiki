@@ -70,15 +70,6 @@
 - Conversion to NextJS completed
 - Started working on a CI / CD for automatic deployment.
 - Assigned development tasks to team members.
-
-## Meeting Date: Feb 11, 2025
-
-**Duration:** 30 minutes
-
-**Meeting Summary:** 
-- Conversion to NextJS completed
-- Started working on a CI / CD for automatic deployment.
-- Assigned development tasks to team members.
 - Deployed a working production level website for demos.
 
 ## Meeting Date: Feb 17, 2025
