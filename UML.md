@@ -11,7 +11,20 @@
 ## Entity Relationship (ER) Diagram
 ![SSP - Class Diagram - Page 1](https://github.com/user-attachments/assets/8ceac87f-b563-4345-ad19-3768f21b36af)
 
-![SSP - Class Diagram - Page 2](https://github.com/user-attachments/assets/09fec9a4-58d0-488d-9325-9ae99e0bd456)
+## User Management System (Handles user accounts, progress tracking, test submissions)
+![SSP - Class Diagram - Page 2](https://github.com/user-attachments/assets/8eb5af19-6ca1-48b6-ad7d-ea8b4381de9f)
+
+## Study Guide System (Generates and stores structured study materials)
+![SSP - Class Diagram - Page 3](https://github.com/user-attachments/assets/c94264dd-7e50-4b69-bff3-237ab6e4c5d1)
+
+## Practice Quiz & Test System (Stores quizzes, questions, and test submissions)
+![SSP - Class Diagram - Page 3](https://github.com/user-attachments/assets/aa723fcd-8695-4ff2-a42d-680d29ca27e5)
+
+## AI Tutor & Chat System (Handles hint generation, AI chat, and RAG queries)
+![SSP - Class Diagram - Page 4](https://github.com/user-attachments/assets/351fefe1-b9ba-49af-bd2f-4f5cfbbcbb5e)
+
+## RAG Query System (Retrieves context for hints and AI tutoring)
+![SSP - Class Diagram - Page 5](https://github.com/user-attachments/assets/44c9cf37-9b50-4f02-9374-1c428a0b24f6)
 
 # Sequence Diagram
 
