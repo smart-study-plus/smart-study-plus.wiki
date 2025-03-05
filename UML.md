@@ -8,7 +8,10 @@
 
 # Class Diagram
 
-![SSP - Class Diagram - Page 1](https://github.com/user-attachments/assets/09fec9a4-58d0-488d-9325-9ae99e0bd456)
+## Entity Relationship (ER) Diagram
+![SSP - Class Diagram - Page 1](https://github.com/user-attachments/assets/8ceac87f-b563-4345-ad19-3768f21b36af)
+
+![SSP - Class Diagram - Page 2](https://github.com/user-attachments/assets/09fec9a4-58d0-488d-9325-9ae99e0bd456)
 
 # Sequence Diagram
 
